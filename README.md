@@ -1,5 +1,7 @@
 # Birdeye Trending Alerts — Real-Time Solana Top-3 Monitor
 
+![Discord Alerts Proof](Screenshot%202026-05-13%20220958.png)
+
 > Submission for the **Birdeye Data BIP Competition — Sprint 4**.
 >
 > A production-grade, fully-asynchronous Python service that watches the Birdeye
